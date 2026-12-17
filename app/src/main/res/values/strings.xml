@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">StitchPro</string>
+    <string name="app_subtitle">Your Fashion Business, Organised.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_finance">Finance</string>
+    <string name="nav_more">More</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_print">Print</string>
+    <string name="cd_pdf">Save as PDF</string>
+    <string name="cd_customer_photo">Customer photograph</string>
+    <string name="cd_studio_banner">StitchPro Atelier Studio</string>
+    <string name="cd_empty_atelier">Atelier dress form illustration</string>
+</resources>

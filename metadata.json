@@ -1,0 +1,6 @@
+{
+  "name": "StitchPro",
+  "description": "Offline-first fashion house and tailoring business management application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
